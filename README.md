@@ -39,6 +39,16 @@ git push origin main vNEW_VERSION
 
 ## Changelog
 
+### v0.9.0 - 2026-12-08
+
+* CI image: docker.io/node:17-alpine3.14 -> docker.io/node:26-alpine3.25
+* Docker image: docker.io/node:20-alpine3.20 -> docker.io/node:26-alpine3.25
+* pino (9.13.0 -> 9.13.1)
+* pino-pretty (13.1.1 -> 13.1.3)
+* @types/express (5.0.3 -> 5.0.6)
+* @types/node (24.6.2 -> 26.6.11)
+* @types/yargs (17.0.33 -> 17.0.35)
+
 ### v0.8.0 - 2025-10-03
 
 * juice version update (11.0.1 -> 11.0.3)

@@ -4,7 +4,7 @@ stages:
 
 build:
   image: 
-    name: docker.io/node:17-alpine3.14
+    name: docker.io/node:26-alpine3.25
     entrypoint: [""]
   stage: build
   script:
