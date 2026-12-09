@@ -39,6 +39,10 @@ git push origin main vNEW_VERSION
 
 ## Changelog
 
+### v0.10.0 - 2026-12-09
+
+* nodejs 26.15
+
 ### v0.9.0 - 2026-12-08
 
 * CI image: docker.io/node:17-alpine3.14 -> docker.io/node:26-alpine3.25
