@@ -39,6 +39,10 @@ git push origin main vNEW_VERSION
 
 ## Changelog
 
+### v0.11.0 - 2026-12-19
+
+* nodejs 26.15.1
+
 ### v0.10.0 - 2026-12-09
 
 * nodejs 26.15
